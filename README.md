@@ -2,7 +2,7 @@
 
  
 <h1 align="center">Hi 👋, I'm Rajneesh Kumar</h1>
-<h3 align="center">Backend Developer</h3>
+<h3 align="center">Backend Engineer | Golang, Microservices, Distributed Systems</h3>
 
 - 🚀 Building scalable backend systems with **Golang**
 - 🧩 Designing **microservices** that communicate over **gRPC** and **REST**
