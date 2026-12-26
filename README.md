@@ -4,11 +4,12 @@
 <h1 align="center">Hi 👋, I'm Rajneesh Kumar</h1>
 <h3 align="center">Golang| Generative AI</h3>
 
-- 🤖 Currently building **Generative AI applications**, including **LLM-powered agents** and **AI automation tools**.
-- 🪈 Expertise in Microservices, gRPC, Postgresql
-- 🌱 Deepening my expertise in **Large Language Models (LLMs)**, **LangChain**, and **Vector Databases** for building production-grade AI systems.
-- 🧠 Working with **Golang,Python**, and modern **GenAI frameworks**.
-- 🔍 Designing **RAG pipelines** using **vector databases** (Pinecone / FAISS / Chroma).
+- 🚀 Building scalable backend systems with **Golang**
+- 🧩 Designing **microservices** that communicate over **gRPC** and **REST**
+- 🗄️ Working with **PostgreSQL** and **Redis** for reliable, high-performance data handling
+- ☁️ Deploying on **AWS** with **Docker** and **Kubernetes**
+- 🤖 Using AI tools like **Claude Code**, **Cursor**, **GitHub Copilot** and **Codex** to build, test and ship faster
+- 🌱 Deepening my expertise in **distributed systems**, **concurrency** and **system design**
 
 
 <h3 align="left">Languages and Tools:</h3>
