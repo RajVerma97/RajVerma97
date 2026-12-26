@@ -1,7 +1,7 @@
 [![@rajverma97's Holopin board](https://holopin.me/rajverma97)](https://holopin.io/@rajverma97#badges)
 
  
-<h1 align="center">Hi 👋, I'm Rajneesh Verma</h1>
+<h1 align="center">Hi 👋, I'm Rajneesh Kumar</h1>
 <h3 align="center">Golang| Generative AI</h3>
 
 - 🤖 Currently building **Generative AI applications**, including **LLM-powered agents** and **AI automation tools**.
