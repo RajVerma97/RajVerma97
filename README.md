@@ -11,26 +11,25 @@
 - 🤖 Using AI tools like **Claude Code**, **Cursor**, **GitHub Copilot** and **Codex** to build, test and ship faster
 - 🌱 Deepening my expertise in **distributed systems**, **concurrency** and **system design**
 
-
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
   <a href="https://skillicons.dev">
     <img
-      src="https://skillicons.dev/icons?i=golang,python,fastapi,django,postgres,pytorch,tensorflow,redis,docker,kubernetes&perline=5"
+      src="https://skillicons.dev/icons?i=golang,postgres,redis,rabbitmq,docker,kubernetes,aws,prometheus,grafana,linux&perline=5"
+      alt="Go, PostgreSQL, Redis, RabbitMQ, Docker, Kubernetes, AWS, Prometheus, Grafana, Linux"
     />
   </a>
 </p>
-
-
+<p align="left">
+  <img src="https://img.shields.io/badge/gRPC-244c5a?style=for-the-badge" alt="gRPC" />
+  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" alt="REST API" />
+  <img src="https://img.shields.io/badge/Microservices-333333?style=for-the-badge" alt="Microservices" />
+</p>
 
 <br>
 
-<h3 align="left">GitHub  Stats</h3>
-<div align="center">
- 
+<h3 align="left">GitHub Stats</h3>
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=RajVerma97&show_icons=true&locale=en&theme=dark" alt="GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RajVerma97&theme=dark" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=RajVerma97&theme=dark" alt="GitHub Streak" />
 </p>
-
-
